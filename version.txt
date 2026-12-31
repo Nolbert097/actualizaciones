@@ -1,2 +1,2 @@
-v3
+v2
 https://github.com/Nolbert097/actualizaciones/releases/latest/download/nmotv.apk
